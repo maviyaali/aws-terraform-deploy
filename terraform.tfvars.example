@@ -1,0 +1,6 @@
+# Copy this file to terraform.tfvars and fill in your own values.
+# terraform.tfvars is gitignored — never commit real secrets.
+
+my_ip         = "YOUR.IP.ADDRESS.HERE/32" # run: curl ifconfig.me
+key_pair_name = "your-ec2-keypair-name"   # create one in EC2 console first
+db_password   = "choose-a-strong-password"
